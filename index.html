@@ -33,7 +33,8 @@
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{
+  html{background:#E9E4F2}
+  body{max-width:430px;margin:0 auto;box-shadow:0 0 40px rgba(0,0,0,.12);overflow-x:hidden;
     font-family:'Nunito Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
     color:var(--ink);background:var(--white);line-height:1.35;font-size:17px;text-align:center;
   }
@@ -227,7 +228,7 @@
   .bonus-valor strong{font-weight:800}
   .bonus-valor .gratis{color:#DC2626}
   .br-mobile{display:none}
-  @media (max-width:600px){ .br-mobile{display:inline} }
+  @media (max-width:99999px){ .br-mobile{display:inline} }
 
   /* 08 Oferta completa */
   .full-box{
@@ -300,14 +301,14 @@
   .review-nome { margin-left:0; }
 
   /* Responsivo */
-  @media (max-width:900px){
+  @media (max-width:99999px){
     .hero-grid{grid-template-columns:1fr;gap:36px}
     .cats{grid-template-columns:repeat(2,1fr)}
     .steps{grid-template-columns:1fr}
     .bonus-grid{grid-template-columns:1fr}
     .galeria{grid-template-columns:repeat(2,1fr)}
   }
-  @media (max-width:600px){
+  @media (max-width:99999px){
     .hero h1{font-size:1.6rem;line-height:1.2}
     .galeria{gap:12px}
     .bonus-grid{grid-template-columns:1fr 1fr;gap:14px}
